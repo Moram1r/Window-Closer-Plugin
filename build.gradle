@@ -1,0 +1,26 @@
+plugins {
+    id 'java'
+    id 'org.jetbrains.intellij.platform' version '2.10.2'
+}
+
+group = 'moramir'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+    intellijPlatform {
+        defaultRepositories()
+    }
+}
+
+dependencies {
+    intellijPlatform {
+        create('IC', '2025.2.4')
+    }
+}
+
+tasks {
+    buildSearchableOptions {
+        enabled = false
+    }
+}

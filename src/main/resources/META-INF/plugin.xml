@@ -1,0 +1,16 @@
+<idea-plugin>
+    <id>moramir.WindowCloserPlugin</id>
+    <name>Window Closer</name>
+    <vendor email="example@example.com" url="http://example.com">example</vendor>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Add your extensions here -->
+    </extensions>
+
+    <actions>
+        <!-- Add your actions here -->
+        <action id="WindowCloser" class="WindowCloser" text="Window Closer" description="Window Closer">
+            <keyboard-shortcut keymap="$default" first-keystroke="ctrl alt BACK_SLASH"/>
+        </action>
+    </actions>
+</idea-plugin>
